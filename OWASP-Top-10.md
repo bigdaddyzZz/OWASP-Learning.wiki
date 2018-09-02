@@ -16,9 +16,15 @@ Here's the initial list:
 [3. Cross Site Scripting [XSS]](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/3.-Cross-Site-Scripting-%5BXSS%5D)
 
 [4. Broken Access Control](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/4.-Broken-Access-Control)
+
 5. Security Misconfiguration
+
 6. Sensitive Data Exposure
+
 7. Insufficient Attack Protection
+
 8. Cross Site Request Forgery [CSRF]
+
 9. Using Components with Known Vulnerabilities
+
 10. Under Protected APIs
