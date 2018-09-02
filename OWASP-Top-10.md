@@ -7,14 +7,18 @@ Their own description says:
 This seems like a place to start. Looking up some details on the OWASP List, One of the first videos on Youtube is [Web Application Security Risks: A Look at OWASP Top Ten 2017 - Christian Wenz](https://www.youtube.com/watch?v=avFR_Af0KGk) so let's give it a shot.
 
 Here's the initial list:
-1. Injection
-1. Broken Authentication and Session Management
-1. Cross-Site Scripting [XSS]
-1. Broken Access Control
-1. Security Misconfiguration
-1. Sensitive Data Exposure
-1. Insufficient Attack Protection
-1. Cross Site Request Forgery [CSRF]
-1. Using Components with Known Vulnerabilities
-1. Under Protected APIs
 
+
+[1. Injection](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/1.-Injection)
+
+[2. Broken Authentication and Session Management](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/2.-Broken-Authentication-and-Session-Management)
+
+[3. Cross Site Scripting [XSS]](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/3.-Cross-Site-Scripting-%5BXSS%5D)
+
+[4. Broken Access Control](https://github.com/bigdaddyzZz/OWASP-Learning/wiki/4.-Broken-Access-Control)
+5. Security Misconfiguration
+6. Sensitive Data Exposure
+7. Insufficient Attack Protection
+8. Cross Site Request Forgery [CSRF]
+9. Using Components with Known Vulnerabilities
+10. Under Protected APIs
