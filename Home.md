@@ -6,3 +6,6 @@ So before I begin, I want to make sure that I understand what my current status 
 5. I'm currently between contracts and I'm hoping to step laterally into Pen Testing using these skills. This documentation is both for my retention and to show potential employers what I'm doing with my time. 
 
 So, here I go, learning OWASP, ZAP, Web app pen testing and the like. 
+
+_09/25 Update_ So I wanted to amend (for myself) that I'm OK with me using new tools that I find along the way and reading alternative books. I've found projects like **Security Shepherd** and **Broken Web Apps** and I like those too. I'll be naming the wiki articles accordingly (dvwa = Damn Vulnerable Web App, BWA = Broken Web App etc).
+
