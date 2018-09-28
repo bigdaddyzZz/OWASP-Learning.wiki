@@ -7,8 +7,8 @@ Data validation is a method used to ensure that values entered by the end user a
 We will be attempting to bypass the built-in data validation in a web form to illustrate its weakness, and find a better solution.
 
 # Background
-Target: OWASP Security Shepherd (192.168.0.47/Shepherd)
-Attacker: OWASP ZAP, Browser
+* Target: OWASP Security Shepherd (192.168.0.47/Shepherd)
+* Attacker: OWASP ZAP, Browser
 
 # Process
 1. Ensure ZAP is capturing requests and login into Security Shepherd
@@ -20,6 +20,7 @@ Attacker: OWASP ZAP, Browser
 
 # Results / Controls
 On the Response tab, you should get a message confirming the successful submission of a negative number anad the Key to submit in the lesson.
+
 `<h2 class='title'>Validation Bypassed</h2><p>You defeated the lesson validation. Result Key: <a>CfTwgEvdz0YI0IiJKGlOw/YiUvEEFhc/Ij+8Ln1nIhKelBJgDH5oNfcU2dwsSOt5Q3Xl9sthC0igwJ0cx35KcRMifR7ieal0lIiUjTCFA0GmQZCHFV7lZ9B5SVi9IFKypekJTVKzhyHTqOqv2IfGug==</a></p>`
 
 # Anything Further
